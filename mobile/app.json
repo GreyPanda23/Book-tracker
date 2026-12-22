@@ -8,6 +8,9 @@
     "backgroundColor": "#ffffff",
     "ios": {
       "supportsTablet": true
-    }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
   }
 }
